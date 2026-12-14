@@ -1,4 +1,10 @@
+# Intelligent Phishing Email Detection and Threat Intelligence Analysis System
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit&logoColor=white)
+![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite&logoColor=white)
+![Gmail API](https://img.shields.io/badge/Gmail%20API-OAuth%202.0-EA4335?logo=gmail&logoColor=white)
+![VirusTotal](https://img.shields.io/badge/Threat%20Intel-VirusTotal%20API-394EFF)
 
 ## 1. Project Overview
 
@@ -208,5 +214,4 @@ streamlit run app.py
 * **Bhuma Karthikeya Sastha** (`2023BCSE07AED611`)
 * **Project Guide:** Swetha
 * **Department:** Department of Computer Science and Engineering, Alliance School of Advanced Computing, Alliance University, Bangalore (December 2026)
-
 
